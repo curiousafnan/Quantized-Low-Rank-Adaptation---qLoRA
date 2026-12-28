@@ -1,0 +1,124 @@
+{
+  "model": "GPT-2 124M",
+  "hardware": "RTX 3090",
+  "rule_17": "GPT-2 124M on RTX 3090. Estimated per session: MSE 1\u20133 min, single-text held-out loss 2\u20135 min, QLoRA 10\u201330 min, excluding downloads.",
+  "reconstruction_mse_best_to_worst": [
+    "int8_per_channel",
+    "int8_per_tensor",
+    "nf4",
+    "uniform_int4"
+  ],
+  "heldout_loss_delta_vs_fp32_nats_per_token": {
+    "fp32": [
+      0,
+      0
+    ],
+    "int8_per_channel": [
+      -0.03,
+      0.03
+    ],
+    "int8_per_tensor": [
+      -0.1,
+      0.1
+    ],
+    "uniform_int4": [
+      0.1,
+      0.6
+    ],
+    "nf4": [
+      0.03,
+      0.35
+    ]
+  },
+  "day57_lora_reference": {
+    "answer_loss": 1.547,
+    "end_loss": 0.11,
+    "stop_rate_pct": 100
+  },
+  "day58_qlora_prediction": {
+    "answer_loss": [
+      1.55,
+      1.85
+    ],
+    "end_loss": [
+      0.08,
+      0.4
+    ],
+    "stop_rate_pct": [
+      90,
+      100
+    ]
+  },
+  "grouped_scales_revision": {
+    "model": "GPT-2 124M",
+    "hardware": "RTX 3090",
+    "rule_17": "GPT-2 124M on RTX 3090. Estimated per session: MSE 1\u20133 min, single-text held-out loss 2\u20135 min, QLoRA 10\u201330 min, excluding downloads.",
+    "reconstruction_mse_best_to_worst": [
+      "int8_per_channel",
+      "int8_per_tensor",
+      "nf4",
+      "uniform_int4"
+    ],
+    "heldout_loss_delta_vs_fp32_nats_per_token": {
+      "fp32": [
+        0,
+        0
+      ],
+      "int8_per_channel": [
+        -0.03,
+        0.03
+      ],
+      "int8_per_tensor": [
+        -0.1,
+        0.1
+      ],
+      "uniform_int4": [
+        0.1,
+        0.6
+      ],
+      "nf4": [
+        0.03,
+        0.35
+      ]
+    },
+    "day57_lora_reference": {
+      "answer_loss": 1.547,
+      "end_loss": 0.11,
+      "stop_rate_pct": 100
+    },
+    "day58_qlora_prediction": {
+      "answer_loss": [
+        1.55,
+        1.85
+      ],
+      "end_loss": [
+        0.08,
+        0.4
+      ],
+      "stop_rate_pct": [
+        90,
+        100
+      ]
+    },
+    "scale_diagnostic": {
+      "layer": "transformer.h.0.attn.c_attn.weight",
+      "tensor_wide_median_code": [
+        25,
+        120
+      ],
+      "grouped_256_median_code": [
+        65,
+        180
+      ],
+      "tensor_wide_zero_fraction": [
+        0.0,
+        0.001
+      ],
+      "grouped_256_zero_fraction": [
+        0.0,
+        0.001
+      ]
+    },
+    "heldout_text": "One original plain-text story; 2,708 GPT-2 tokens."
+  }
+}
