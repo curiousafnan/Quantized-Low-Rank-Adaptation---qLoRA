@@ -1,0 +1,38 @@
+{
+  "tokens": 2708,
+  "context": 1024,
+  "stride": 512,
+  "uniform_guess_loss": 10.82490511970208,
+  "scores": [
+    {
+      "format": "fp32",
+      "loss": 3.410280195073444,
+      "delta_vs_fp32": 0.0
+    },
+    {
+      "format": "int8_per_tensor",
+      "loss": 3.5392408972522804,
+      "delta_vs_fp32": 0.1289607021788366
+    },
+    {
+      "format": "int8_per_channel",
+      "loss": 3.483842635357296,
+      "delta_vs_fp32": 0.07356244028385239
+    },
+    {
+      "format": "uniform_int4",
+      "loss": 7.8530452303398475,
+      "delta_vs_fp32": 4.442765035266404
+    },
+    {
+      "format": "nf4",
+      "loss": 11.412755974994006,
+      "delta_vs_fp32": 8.002475779920562
+    },
+    {
+      "format": "nf4_blocks_only",
+      "loss": 3.5638098328325816,
+      "delta_vs_fp32": 0.15352963775913775
+    }
+  ]
+}

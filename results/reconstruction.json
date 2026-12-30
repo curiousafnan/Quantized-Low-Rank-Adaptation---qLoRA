@@ -1,0 +1,22 @@
+[
+  {
+    "format": "int8_per_channel",
+    "mse": 2.0533628811763993e-06,
+    "weights": 124318464
+  },
+  {
+    "format": "int8_per_tensor",
+    "mse": 0.00013496028227227548,
+    "weights": 124318464
+  },
+  {
+    "format": "nf4",
+    "mse": 0.00016326301552139184,
+    "weights": 124318464
+  },
+  {
+    "format": "uniform_int4",
+    "mse": 0.0002449529163144756,
+    "weights": 124318464
+  }
+]
