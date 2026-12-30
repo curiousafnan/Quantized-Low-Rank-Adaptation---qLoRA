@@ -49,6 +49,26 @@
       100
     ]
   },
+  "scale_diagnostic": {
+    "layer": "transformer.h.0.attn.c_attn.weight",
+    "tensor_wide_median_code": [
+      25,
+      120
+    ],
+    "grouped_256_median_code": [
+      65,
+      180
+    ],
+    "tensor_wide_zero_fraction": [
+      0.0,
+      0.001
+    ],
+    "grouped_256_zero_fraction": [
+      0.0,
+      0.001
+    ]
+  },
+  "heldout_text": "One original plain-text story; 2,708 GPT-2 tokens.",
   "grouped_scales_revision": {
     "model": "GPT-2 124M",
     "hardware": "RTX 3090",
